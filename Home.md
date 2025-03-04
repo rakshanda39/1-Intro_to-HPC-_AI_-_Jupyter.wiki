@@ -22,7 +22,45 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 📸 Photo filters on Snapchat & Instagram  
 🎥 Movie & music recommendations on Netflix, YouTube, & Spotify  
 
-💡 **Quick Thought:** Where else do you see AI? Jot down your ideas! 📝  
+💡 **Quick Thought:** Where else do you see AI? Jot down your ideas! 📝 
+
+## 🤖 1. **Deep Neural Networks (DNN) – Machines that Learn! 🧠💡**  
+
+A **Deep Neural Network (DNN)** is a machine learning model that mimics the human brain using layers of interconnected nodes (neurons). These networks learn patterns to make predictions and classifications!  
+
+### 🔹 **How Does a Neural Network Work?**  
+1️⃣ **Input Layer** – Raw data enters the model.  
+2️⃣ **Hidden Layers** – Process data using mathematical computations.  
+3️⃣ **Output Layer** – Generates the final prediction or classification.  
+
+<p align="center">
+  <img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" alt="Simple Neural Network" width="300">
+</p>
+<p align="center"><small>🖼️ Figure 1: A Simple Neural Network</small></p>  
+
+💡 **Cool Fact:** DNNs power facial recognition, self-driving cars, and even language models like ChatGPT!  
+
+---
+
+## 🔍 2. **Retrieval-Augmented Generation (RAG) – Smart AI Assistance! 🤯📚**  
+
+RAG is a powerful AI technique that **combines searching for relevant information** (retrieval) and **generating intelligent responses** (generation). It makes AI smarter by providing accurate, real-world knowledge!  
+
+### 🔹 **How Does RAG Work?**  
+🔎 **Retriever** – Finds useful data from a database (e.g., articles, research papers, the internet).  
+💬 **Generator** – Uses that data to create a meaningful and accurate response.  
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/refs/heads/main/RAG.webp" alt="Retrieval-Augmented Generation" width="300">
+</p>
+<p align="center"><small>🖼️ Figure 2: Retrieval-Augmented Generation in Action</small></p>  
+
+### 💡 **Why is RAG Important?**  
+✅ Enhances AI-generated responses with real-world facts.  
+✅ Reduces hallucination (wrong answers) in AI models.  
+✅ Used in chatbots, research assistants, and knowledge-based systems.  
+
+💭 **Quick Thought:** Can you think of apps or tools that use RAG? 🤔 Share your ideas! 📝  
 
 ---
 
@@ -59,47 +97,6 @@ Quick, Draw! is an interactive AI-powered game by Google that challenges you to 
 4️⃣ If it recognizes the drawing correctly, you win that round!  
 
 🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
-
----
-
-## 🤖 **Deep Neural Networks (DNN) Explained with Simple Images** 🧠💡
-
-### **What is a Deep Neural Network?**
-A **Deep Neural Network (DNN)** is a type of machine learning model that mimics the human brain by using layers of interconnected nodes (neurons). These networks learn patterns from data to make predictions or classifications.
-
-<p align="center">
-  <img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" alt="Simple Neural Network" width="300">
-</p>
-<p align="center"><small>Figure 1: Simple Neural Network</small></p>
- 
-- **Input Layer**: The raw data enters the model.  
-- **Hidden Layers**: Layers between the input and output that perform computations.  
-- **Output Layer**: The result or prediction after processing the data.
-
-### **How it Works**  
-1. The input (like an image, text, or data) is fed into the network.
-2. Each layer of neurons processes the data and sends it to the next layer.
-3. The network uses a process called **backpropagation** to learn from errors and adjust the weights of connections between neurons.
-
----
-
-## 📚 **Retrieval-Augmented Generation (RAG) Explained with Simple Images** 🔍💡
-
-### **What is Retrieval-Augmented Generation?**
-RAG is a technique that combines two steps: retrieval of relevant information from a large database and generation of answers based on that information. It helps improve the performance of AI systems in tasks like answering questions, creating summaries, and more.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/refs/heads/main/RAG.webp" alt="Retrieval-Augmented Generation" width="300">
-</p>
-<p align="center"><small>Figure 2: Retrieval-Augmented Generation</p>
- 
-- **Retriever**: A part of the model that searches for relevant information from a database (e.g., documents, websites).
-- **Generator**: Once the relevant information is retrieved, this part of the model generates an answer or output based on it.
-
-### **How it Works**  
-1. The system takes an input question or prompt.
-2. The **Retriever** fetches relevant information from a knowledge base.
-3. The **Generator** takes this information and produces a coherent answer or response.
 
 ---
 
