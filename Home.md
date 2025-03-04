@@ -147,7 +147,7 @@ print("The sum is:", sum)
 ---
 
 ### 🔹 **AI-Powered Interaction 🤖**
-🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1236)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67c75103-cb54-8005-afc9-111747f67af2)
 
 ```python
 # This code asks for your name and greets you  
