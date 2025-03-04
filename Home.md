@@ -88,12 +88,11 @@ A **Deep Neural Network (DNN)** is a type of machine learning model that mimics 
 ### **What is Retrieval-Augmented Generation?**
 RAG is a technique that combines two steps: retrieval of relevant information from a large database and generation of answers based on that information. It helps improve the performance of AI systems in tasks like answering questions, creating summaries, and more.
 
-### **Image Explanation**  
-You can illustrate RAG with a diagram like this:
-
-![Retrieval-Augmented Generation](https://www.google.com/search?q=retrieval+augmented+generation+image&tbm=isch)
-
-**Explanation**:  
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/refs/heads/main/RAG.webp" alt="Retrieval-Augmented Generation" width="300">
+</p>
+<p align="center"><small>Figure 2: Retrieval-Augmented Generation></p>
+ 
 - **Retriever**: A part of the model that searches for relevant information from a database (e.g., documents, websites).
 - **Generator**: Once the relevant information is retrieved, this part of the model generates an answer or output based on it.
 
