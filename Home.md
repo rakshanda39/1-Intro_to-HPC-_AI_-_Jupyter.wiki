@@ -40,7 +40,7 @@ A **Deep Neural Network (DNN)** is a machine learning model that mimics the huma
 </p>
 <p align="center"><small>🖼️ Figure 1: A Simple Neural Network</small></p>  
 
-💡 **Cool Fact:** DNNs power facial recognition, self-driving cars, and even language models like ChatGPT!  
+💡 **Cool Fact:** DNNs power facial recognition, self-driving cars, and even language models like ChatGPT!  🤖
 
 ---
 
