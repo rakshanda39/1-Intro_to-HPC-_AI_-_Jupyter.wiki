@@ -136,10 +136,10 @@ print("Hello AI World!")
 
 ```python
 # This code adds two numbers  
-a = 10  
-b = 5  
-sum = a + b  
-print("The sum is:", sum)
+a = 10  # First number
+b = 5   # Second number
+sum = a + b  # Addition operation
+print("The sum is:", sum)   # Displaying output
 ```
 👉 Press the **Play Icon** to run it!  
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢
