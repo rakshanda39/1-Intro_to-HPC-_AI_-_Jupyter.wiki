@@ -120,11 +120,6 @@ print("Nice to meet you, " + name + "!")
 3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
 4️⃣ Click **Train Model** → **Preview** to test!  
 
-### 🔹 **Play Quick, Draw! (AI That Learns From Your Sketches) ✏️**
-1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)  
-2️⃣ Draw simple objects (cat, house, tree)  
-3️⃣ Watch AI try to guess your drawings! 🎨  
-
 ---
 
 # 🔥 6. Wrap-Up & Next Steps
