@@ -139,15 +139,29 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎯 6. Wrap-Up & Next Steps
-🎉 Great job! You explored AI, learned Python, and even trained an AI model! Here’s what we covered:
+# 🔥 6. Wrap-Up & Next Steps
 
-✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
-✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
-✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
-✅ We trained an AI—without writing any code! 🎓🤖  
+## ✅ What We Learned
+✔ **AI is everywhere!** 🌍  
+✔ **AI can generate text and images** (ChatGPT, DALL·E) 📝🎨  
+✔ **Jupyter Notebooks** help us write AI code easily ☁️💻  
+✔ **Python** can print, do math, and take user input 🐍✍️  
 
-🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨  
+## 🚀 Next Workshop: Data Exploration & Management!
+We'll explore real AI datasets and create colorful charts with Python! 📊✨  
 
-🔗 **Additional AI Resources 📚**  
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+## 📝 Homework (Optional)
+1️⃣ **Explore ChatGPT:** Ask it fun questions. 🤖  
+2️⃣ **Try DALL·E:** Generate an AI image and share it. 🖼️  
+3️⃣ **Modify Python Code:** Change numbers/messages and see what happens. 🔢✏️  
+
+## 👩‍💻 Want More?  
+Try **[Google’s Quick, Draw!](https://quickdraw.withgoogle.com/)**—see if AI guesses your doodles! 🎨🤔  
+
+## 🔗 Resources  
+📌 [Google Colab](https://colab.research.google.com/) _(opens in a new tab)_  
+📌 [Teachable Machine](https://teachablemachine.withgoogle.com/) _(opens in a new tab)_  
+📌 [ChatGPT](https://chat.openai.com/) _(opens in a new tab)_  
+📌 [DALL·E](https://openai.com/dall-e) _(opens in a new tab)_  
+
+🎉 **Great job!** You’ve taken your first step into AI! 🚀  
