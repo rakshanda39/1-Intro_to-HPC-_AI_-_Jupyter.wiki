@@ -30,7 +30,7 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 
 ### 🤖 **ChatGPT (AI that Writes) 📝💡**  
 Try this: *"Write a funny story about a robot in school."*  
-🔗 [ChatGPT](https://chat.openai.com/){:target="_blank"}
+🔗 [ChatGPT](https://chat.openai.com/){:target="https://chatgpt.com/"}
 
 ### 🎨 **DALL·E (AI that Creates Art) 🖼️**  
 Try this: *"A futuristic high school classroom with AI-powered robots."*  
