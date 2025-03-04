@@ -26,47 +26,7 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 
 ---
 
-## 🤖 2. **Deep Neural Networks (DNN) – Machines that Learn! 🧠💡**  
-
-A **Deep Neural Network (DNN)** is a machine learning model that mimics the human brain using layers of interconnected nodes (neurons). These networks learn patterns to make predictions and classifications!  
-
-### 🔹 **How Does a Neural Network Work?**  
-1️⃣ **Input Layer** – Raw data enters the model.  
-2️⃣ **Hidden Layers** – Process data using mathematical computations.  
-3️⃣ **Output Layer** – Generates the final prediction or classification.  
-
-<p align="center">
-  <img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" alt="Simple Neural Network" width="300">
-</p>
-<p align="center"><small>🖼️ Figure 1: A Simple Neural Network</small></p>  
-
-💡 **Cool Fact:** DNNs power facial recognition, self-driving cars, and even language models like ChatGPT!  🤖
-
----
-
-## 🔍 3. **Retrieval-Augmented Generation (RAG) – Smart AI Assistance! 🤯📚**  
-
-RAG is a powerful AI technique that **combines searching for relevant information** (retrieval) and **generating intelligent responses** (generation). It makes AI smarter by providing accurate, real-world knowledge!  
-
-### 🔹 **How Does RAG Work?**  
-🔎 **Retriever** – Finds useful data from a database (e.g., articles, research papers, the internet).  
-💬 **Generator** – Uses that data to create a meaningful and accurate response.  
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/refs/heads/main/RAG.webp" alt="Retrieval-Augmented Generation" width="300">
-</p>
-<p align="center"><small>🖼️ Figure 2: Retrieval-Augmented Generation in Action</small></p>  
-
-### 💡 **Why is RAG Important?**  
-✅ Enhances AI-generated responses with real-world facts.  
-✅ Reduces hallucination (wrong answers) in AI models.  
-✅ Used in chatbots, research assistants, and knowledge-based systems.  
-
-💭 **Quick Thought:** Can you think of apps or tools that use RAG? 🤔 Share your ideas! 📝  
-
----
-
-## 🎬 4. Fun AI Demos 🎮
+## 🎬 2. Fun AI Demos 🎮
 
 ### 🤖 **ChatGPT (AI that Writes) 📝💡**  
 Try this: *"Write a funny story about a robot in school."*  
@@ -102,7 +62,7 @@ Quick, Draw! is an interactive AI-powered game by Google that challenges you to 
 
 ---
 
-## 💻 5. Getting Started with Jupyter Notebooks 🖥️
+## 💻 3. Getting Started with Jupyter Notebooks 🖥️
 ### **What is a Jupyter Notebook? 📒**
 A Jupyter Notebook is like a smart digital notebook where you can write and run Python code in small sections (cells). Think of it as typing notes and instantly running experiments on a computer! 📝💡
 
@@ -117,7 +77,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 ---
 
-## 🐍 6. Your First Python Code (Step-by-Step) 🚀
+## 🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 **Print a Message 📢**
 🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67c74fdc-cea4-8005-a40e-4ca5dc9c94f8)
@@ -164,7 +124,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎭 7. No-Code AI Activity (Hands-On!) 🎨
+## 🎭 5. No-Code AI Activity (Hands-On!) 🎨
 
 ### 🔹 **Train Your Own AI! 🏆**
 1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/)  
@@ -179,7 +139,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎯 8. Wrap-Up & Next Steps
+## 🎯 6. Wrap-Up & Next Steps
 🎉 Great job! You explored AI, learned Python, and even trained an AI model! Here’s what we covered:
 
 ✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
