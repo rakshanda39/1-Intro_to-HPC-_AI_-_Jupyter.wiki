@@ -1,6 +1,3 @@
-I apologize for the misunderstanding. Here's your entire workshop as a **single markdown cell** as you requested:
-
-```markdown
 🚀✨ Workshop 1: ✨ AI Magic with Jupyter! ✨🚀  
 🎯 Goal  
 🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover how AI works, see cool demos, and even write your first AI-powered Python code—all without any prior experience. 🤖🔥  
