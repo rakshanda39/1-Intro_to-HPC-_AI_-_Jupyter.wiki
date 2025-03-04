@@ -25,20 +25,26 @@ Artificial Intelligence (AI) enables machines to learn, reason, and make decisio
 
 ---
 
-## 🎬 2. **Fun AI Demos** 🎮
-Show students real AI applications before coding!
+## 🎬 2. Fun AI Demos 🎮  
+Show students real AI applications before coding!  
 
-🔹 **ChatGPT (Text AI)** 📝  
-Try this: "Write a funny story about a robot in school."  
-[[ChatGPT explanation for the demo](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)  
+### 🔹 ChatGPT (Text AI) 📝  
+💡 Try this: **"Write a funny story about a robot in school."**  
+🔗 [ChatGPT explanation for the demo](https://openai.com/chatgpt) (opens in a new tab)  
 
-🔹 **DALL·E (Image AI)** 🎨  
-Try this: "A futuristic high school classroom with AI-powered robots."  
-[[ChatGPT explanation for the demo](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)  
+📌 **Discussion**: Why does AI sometimes give weird answers?  
 
-🔹 **Teachable Machine (Zero-Code AI!)** 🤖  
-- Train AI to recognize hand gestures (✋✊✌️) without coding!  
-[[Teachable Machine](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)  
+### 🔹 DALL·E (Image AI) 🎨  
+💡 Try this: **"A futuristic high school classroom with AI-powered robots."**  
+🔗 [DALL·E explanation for the demo](https://openai.com/dall-e) (opens in a new tab)  
+
+📌 **Explore**: How does AI turn text into images?  
+
+### 🔹 Teachable Machine (Zero-Code AI!) 🤖  
+💡 **Train AI to recognize hand gestures** (✋✊✌️) without coding!  
+🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/) (opens in a new tab)  
+
+📌 **Activity**: Record three hand gestures, train the model, and see how AI recognizes them in real-time! 
 
 ---
 
