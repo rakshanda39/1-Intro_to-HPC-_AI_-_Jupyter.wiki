@@ -37,10 +37,27 @@ Try this: *"A futuristic high school classroom with AI-powered robots."*
 🔗 [DALL·E](https://openai.com/dall-e)
 
 ### 🎓 **Teachable Machine (Train an AI!) 🤖**  
-No coding needed! Teach AI to recognize hand gestures (✋✊✌️).  
+
+Teachable Machine is a free, web-based tool by Google that allows anyone to train an AI model without writing any code! You can use it to teach an AI to recognize different images, sounds, or poses.
+
+#### 🔹 How it Works:  
+1️⃣ Upload or capture images of different objects or gestures (e.g., ✋✊✌️).  
+2️⃣ Train the AI by labeling the images.  
+3️⃣ The AI learns patterns from the examples you provide.  
+4️⃣ Test the AI in real-time by showing it new images!  
+
 🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 ### ✏️ **Quick, Draw! (AI that Guesses Drawings) 🎮**  
+
+Quick, Draw! is an interactive AI-powered game by Google that challenges you to draw objects while an AI tries to guess them. The AI has been trained on millions of doodles, so it improves as more people play.
+
+#### 🔹 How it Works:  
+1️⃣ The game gives you a word (e.g., “cat,” “house,” “tree”).  
+2️⃣ You have 20 seconds to draw the object.  
+3️⃣ The AI guesses what you’re drawing in real-time.  
+4️⃣ If it recognizes the drawing correctly, you win that round!  
+
 🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
 
 ---
