@@ -91,7 +91,7 @@ RAG is a technique that combines two steps: retrieval of relevant information fr
 <p align="center">
   <img src="https://raw.githubusercontent.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/refs/heads/main/RAG.webp" alt="Retrieval-Augmented Generation" width="300">
 </p>
-<p align="center"><small>Figure 2: Retrieval-Augmented Generation></p>
+<p align="center"><small>Figure 2: Retrieval-Augmented Generation</p>
  
 - **Retriever**: A part of the model that searches for relevant information from a database (e.g., documents, websites).
 - **Generator**: Once the relevant information is retrieved, this part of the model generates an answer or output based on it.
