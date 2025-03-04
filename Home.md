@@ -132,7 +132,7 @@ print("Hello AI World!")
 ---
 
 ### 🔹 **Do Basic Math ➕➖**
-🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1235)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67c75037-bd90-8005-861f-8555114b144d)
 
 ```python
 # This code adds two numbers  
