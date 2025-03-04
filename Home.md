@@ -48,25 +48,26 @@ Show students real AI applications before coding!
 
 ---
 
-## 💻 3. **Getting Started with Jupyter Notebooks** 🖥️
+## 💻 3. Getting Started with Jupyter Notebooks 🖥️  
 
-🔹 **What is Jupyter Notebook?** 📒  
-A simple online tool to write and run Python code interactively.
+### 🔹 What is Jupyter Notebook? 📒  
+A simple online tool to write and run Python code interactively.  
 
-🔹 **Open Google Colab (No Installation Needed!)**
-1️⃣ Go to [[Google Colab](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)  
+### 🔹 Open Google Colab (No Installation Needed!)  
+1️⃣ Go to [Google Colab](https://colab.research.google.com/) (opens in a new tab)  
 2️⃣ Click **New Notebook**  
 3️⃣ Delete the first empty cell  
 
-📌 **Jupyter notebooks are used by AI engineers and researchers worldwide!**
+📌 **Jupyter notebooks are widely used by AI engineers and researchers!**  
 
 ---
 
-## 🐍 4. **Writing Your First Python Code** 🚀
+## 🐍 4. Writing Your First Python Code 🚀  
 
-🔹 **Print a Message** 📢  
+### 🔹 Print a Message 📢  
 ```python
 print("Hello AI!")
+
 ```
 [[ChatGPT explanation for the code](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)
 
