@@ -58,13 +58,17 @@ A Jupyter Notebook is like a smart **digital notebook** where you can write and 
 ```python
 print("Hello AI World!")
 ```
-[[ChatGPT explanation for the code](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)
+# 👉 Step 3: Press the Play Icon to run it! 🎉
+✅ If done correctly, you should see: Hello AI World! printed below the cell.
 
-🔹 **Do Basic Math** ➕➖  
+## 🔹 Do Basic Math ➕➖
+👉 **Step 1**: Click inside a new code cell  
+👉 **Step 2**: Copy and paste the following code:
+
 ```python
-a = 10  
-b = 5  
-sum = a + b  
+a = 10
+b = 5
+sum = a + b
 print("The sum is:", sum)
 ```
 [[ChatGPT explanation for the code](https://chatgpt.com/c/67c668ec-a77c-8005-bc0d-5830cfee0391#)](#) (opens in a new tab)
