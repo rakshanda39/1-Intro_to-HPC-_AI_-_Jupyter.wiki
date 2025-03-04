@@ -30,18 +30,18 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 
 ### 🤖 **ChatGPT (AI that Writes) 📝💡**  
 Try this: *"Write a funny story about a robot in school."*  
-🔗 [ChatGPT](https://chat.openai.com/){:target="https://chatgpt.com/"}
+🔗 [ChatGPT](https://chat.openai.com/)
 
 ### 🎨 **DALL·E (AI that Creates Art) 🖼️**  
 Try this: *"A futuristic high school classroom with AI-powered robots."*  
-🔗 [DALL·E](https://openai.com/dall-e){:target="_blank"}
+🔗 [DALL·E](https://openai.com/dall-e)
 
 ### 🎓 **Teachable Machine (Train an AI!) 🤖**  
 No coding needed! Teach AI to recognize hand gestures (✋✊✌️).  
-🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/){:target="_blank"}
+🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 ### ✏️ **Quick, Draw! (AI that Guesses Drawings) 🎮**  
-🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/){:target="_blank"}
+🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
 
 ---
 
@@ -52,7 +52,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding! 🚀**
 
 ### **🚀 Open Google Colab (Easiest Way!)**
-1️⃣ Click [Google Colab](https://colab.research.google.com/){:target="_blank"}  
+1️⃣ Click [Google Colab](https://colab.research.google.com/) 
 2️⃣ Click **New Notebook**  
 3️⃣ 🎉 You’re ready to code!  
 
@@ -63,7 +63,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ## 🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 **Print a Message 📢**
-🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1234){:target="_blank"}
+🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1234)
 
 ```python
 # This code prints a message  
@@ -75,7 +75,7 @@ print("Hello AI World!")
 ---
 
 ### 🔹 **Do Basic Math ➕➖**
-🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1235){:target="_blank"}
+🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1235)
 
 ```python
 # This code adds two numbers  
@@ -90,7 +90,7 @@ print("The sum is:", sum)
 ---
 
 ### 🔹 **AI-Powered Interaction 🤖**
-🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1236){:target="_blank"}
+🔗 [ChatGPT explanation for the code](https://chat.openai.com/g/g-1236)
 
 ```python
 # This code asks for your name and greets you  
@@ -110,13 +110,13 @@ print("Nice to meet you, " + name + "!")
 ## 🎭 5. No-Code AI Activity (Hands-On!) 🎨
 
 ### 🔹 **Train Your Own AI! 🏆**
-1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/){:target="_blank"}  
+1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/)  
 2️⃣ Choose **Image Project** → **Standard Image Model**  
 3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
 4️⃣ Click **Train Model** → **Preview** to test!  
 
 ### 🔹 **Play Quick, Draw! (AI That Learns From Your Sketches) ✏️**
-1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/){:target="_blank"}  
+1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)  
 2️⃣ Draw simple objects (cat, house, tree)  
 3️⃣ Watch AI try to guess your drawings! 🎨  
 
