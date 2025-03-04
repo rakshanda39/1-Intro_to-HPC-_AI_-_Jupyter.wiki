@@ -67,15 +67,11 @@ Quick, Draw! is an interactive AI-powered game by Google that challenges you to 
 ### **What is a Deep Neural Network?**
 A **Deep Neural Network (DNN)** is a type of machine learning model that mimics the human brain by using layers of interconnected nodes (neurons). These networks learn patterns from data to make predictions or classifications.
 
-### **Image Explanation**  
-You can use a simple diagram of a neural network, such as this:
-
 <p align="center">
   <img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" alt="Simple Neural Network" width="300">
 </p>
 <p align="center"><small>Figure 1: Simple Neural Network</small></p>
-
-**Explanation**:  
+ 
 - **Input Layer**: The raw data enters the model.  
 - **Hidden Layers**: Layers between the input and output that perform computations.  
 - **Output Layer**: The result or prediction after processing the data.
