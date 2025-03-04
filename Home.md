@@ -70,7 +70,10 @@ A **Deep Neural Network (DNN)** is a type of machine learning model that mimics 
 ### **Image Explanation**  
 You can use a simple diagram of a neural network, such as this:
 
-![Simple Neural Network]<img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" width="400">
+<p align="center">
+  <img src="https://github.com/rakshanda39/1-Intro_to-HPC-_AI_-_Jupyter/blob/main/Screenshot%20(610).png" alt="Simple Neural Network" width="300">
+</p>
+<p align="center"><small>Figure 1: Simple Neural Network</small></p>
 
 **Explanation**:  
 - **Input Layer**: The raw data enters the model.  
