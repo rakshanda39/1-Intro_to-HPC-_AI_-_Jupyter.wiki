@@ -48,18 +48,6 @@ Teachable Machine is a free, web-based tool by Google that allows anyone to trai
 
 🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
-### ✏️ **Quick, Draw! (AI that Guesses Drawings) 🎮**  
-
-Quick, Draw! is an interactive AI-powered game by Google that challenges you to draw objects while an AI tries to guess them. The AI has been trained on millions of doodles, so it improves as more people play.
-
-#### 🔹 How it Works:  
-1️⃣ The game gives you a word (e.g., “cat,” “house,” “tree”).  
-2️⃣ You have 20 seconds to draw the object.  
-3️⃣ The AI guesses what you’re drawing in real-time.  
-4️⃣ If it recognizes the drawing correctly, you win that round!  
-
-🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
-
 ---
 
 ## 💻 3. Getting Started with Jupyter Notebooks 🖥️
