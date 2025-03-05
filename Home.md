@@ -80,7 +80,7 @@ print("Hello AI World!")
 ---
 
 ### 🔹 **Do Basic Math ➕➖**
-🔗 [ChatGPT explanation for the code](https://chatgpt.com/c/67c75037-bd90-8005-861f-8555114b144d)
+🔗 [ChatGPT explanation for the code](https://chatgpt.com/share/67c79638-bbbc-8005-9390-cec72b476e48)
 
 ```python
 # This code adds two numbers  
