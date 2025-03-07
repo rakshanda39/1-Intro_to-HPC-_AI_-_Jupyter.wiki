@@ -131,9 +131,3 @@ print("Nice to meet you, " + name + "!")
 
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
-
-<script>
-document.querySelectorAll('a').forEach(link => {
-    link.setAttribute('target', '_blank');
-});
-</script>
