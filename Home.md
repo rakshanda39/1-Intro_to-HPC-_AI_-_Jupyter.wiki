@@ -76,10 +76,17 @@ print("Hello AI World!")  # This will display "Hello AI World!" in the output
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
+# Assigning the value 10 to variable 'a'
 a = 10
+
+# Assigning the value 5 to variable 'b'
 b = 5
+
+# Calculating the sum of 'a' and 'b' and storing it in the variable 'sum'
 sum = a + b
-print("The sum is:", sum)
+
+# Printing the result of the sum to the screen
+print("The sum is:", sum)  # This will print: "The sum is: 15"
 ```
 3️⃣ Press the Play Icon(▶) to run it!  
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
