@@ -65,7 +65,8 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 1️⃣ Click inside a code cell (A gray box labeled 'Code')  
 2️⃣ Copy and paste the following code:
 ```python
-print("Hello AI World!")
+# The print function outputs the message to the screen
+print("Hello AI World!")  # This will display "Hello AI World!" in the output
 ```
 3️⃣ Press the Play Icon(▶) to run it! 🎉  
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
