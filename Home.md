@@ -59,8 +59,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ---
 
 ##  🐍 4. Your First Python Code (Step-by-Step) 🚀
-**ChatGPT explanation for the code:**  
-[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)
+**ChatGPT explanation for the code:** [**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)
 
 ### 🔹 Print a Message 📢
 1️⃣ Click inside a code cell (A gray box labeled 'Code')  
