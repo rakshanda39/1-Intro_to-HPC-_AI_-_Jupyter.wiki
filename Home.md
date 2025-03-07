@@ -117,8 +117,8 @@ print("Nice to meet you, " + name + "!")
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
 ✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
 ✅ We trained an AI—without writing any code! 🎓🤖  
-
-🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨  
+🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨
+  
 ---
 
 🔗 **Additional AI Resources** 📚  
