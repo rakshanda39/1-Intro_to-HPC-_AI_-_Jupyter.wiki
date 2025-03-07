@@ -111,7 +111,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎯 6. Wrap-Up & Next Steps
+## 🎯 6. Wrap-Up & Next Steps# 
 🎉 Great job! You explored AI, learned Python, and even trained an AI model! Here’s what we covered:
 ✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
@@ -121,5 +121,5 @@ print("Nice to meet you, " + name + "!")
   
 ---
 
-🔗 **Additional AI Resources** 📚  
+# 🔗 **Additional AI Resources** 📚  
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
