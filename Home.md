@@ -61,12 +61,12 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ## 🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
-👉 **Step 1:** Click inside a code cell (A gray box labeled 'Code')  
-👉 **Step 2:** Copy and paste the following code:
+1️⃣** Click inside a code cell (A gray box labeled 'Code')  
+2️⃣** Copy and paste the following code:
 ```python
 print("Hello AI World!")
 ```
-👉 **Step 3:** Press the Play Icon to run it! 🎉  
+3️⃣** Press the Play Icon to run it! 🎉  
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ### 🔹 Do Basic Math ➕➖
