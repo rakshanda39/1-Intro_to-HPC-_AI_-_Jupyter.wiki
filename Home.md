@@ -79,7 +79,7 @@ sum = a + b
 print("The sum is:", sum)
 ```
 3️⃣ Press the Play Icon to run it!  
-🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢
+🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ### 🔹 AI-Powered Interaction 🤖
