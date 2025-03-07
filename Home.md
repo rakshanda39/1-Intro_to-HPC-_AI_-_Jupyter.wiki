@@ -122,10 +122,10 @@ print("Nice to meet you, " + name + "!")
 ---
 
 # 🔗 **Additional AI Resources** 📚  
-- [Beginner’s Guide to AI](https://www.elementsofai.com/)  
-- [Learn Python with Fun Projects](https://www.codecademy.com/learn/learn-python-3)  
-- [AI Experiments for Kids](https://experiments.withgoogle.com/collection/ai)  
-- [Intro to AI & Machine Learning](https://www.coursera.org/learn/machine-learning)  
-- [Build Your First AI Model](https://www.fast.ai/)
+[Beginner’s Guide to AI](https://www.elementsofai.com/){:target="_blank"}
+[Learn Python with Fun Projects](https://www.codecademy.com/learn/learn-python-3){:target="_blank"}
+[AI Experiments for Kids](https://experiments.withgoogle.com/collection/ai){:target="_blank"}
+[Intro to AI & Machine Learning](https://www.coursera.org/learn/machine-learning){:target="_blank"}
+[Build Your First AI Model](https://www.fast.ai/){:target="_blank"}
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
