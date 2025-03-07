@@ -1,4 +1,5 @@
-# 🚀✨ Workshop 1: AI Magic with Jupyter! ✨🚀
+```markdown
+# 🚀✨ Workshop 1: ✨ AI Magic with Jupyter! ✨🚀
 
 ## 🎯 Goal
 🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover how AI works, see cool demos, and even write your first AI-powered Python code—all without any prior experience. 🤖🔥
@@ -28,18 +29,18 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 ## 🎬 2. Fun AI Demos 🎮
 ### 🤖 ChatGPT (AI that Writes) 📝💡  
 Try this: _"Write a funny story about a robot in school."_  
-🔗 [ChatGPT](https://openai.com/chatgpt)
+🔗 ChatGPT
 
 ### 🎨 DALL·E (AI that Creates Art) 🖼️  
 Try this: _"A futuristic high school classroom with AI-powered robots."_  
-🔗 [DALL·E](https://openai.com/dall-e)
+🔗 DALL·E
 
 ### 🎓 Teachable Machine (Train an AI!) 🤖  
 No coding needed! Teach AI to recognize hand gestures (✋✊✌️).  
-🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/)
+🔗 Teachable Machine
 
 ### ✏️ Quick, Draw! (AI that Guesses Drawings) 🎮  
-🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
+🔗 Quick, Draw!
 
 ---
 
@@ -50,7 +51,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding! 🚀**  
 
 ### 🚀 Open Google Colab (Easiest Way!)
-1️⃣ Click [Google Colab](https://colab.research.google.com/)  
+1️⃣ Click Google Colab  
 2️⃣ Click **New Notebook**  
 3️⃣ 🎉 You’re ready to code!  
 
@@ -61,25 +62,34 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ## 🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
+👉 **Step 1:** Click inside a code cell (A gray box labeled 'Code')  
+👉 **Step 2:** Copy and paste the following code:
 ```python
 print("Hello AI World!")
 ```
-👉 **Run the cell** and see: `Hello AI World!` printed below the cell.
+👉 **Step 3:** Press the Play Icon to run it! 🎉  
+✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ### 🔹 Do Basic Math ➕➖
+👉 **Step 1:** Click inside a new code cell  
+👉 **Step 2:** Copy and paste the following code:
 ```python
 a = 10
 b = 5
 sum = a + b
 print("The sum is:", sum)
 ```
+👉 **Step 3:** Press the Play Icon to run it!  
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢
 
 ### 🔹 AI-Powered Interaction 🤖
+👉 **Step 1:** Click inside a new code cell  
+👉 **Step 2:** Copy and paste the following code:
 ```python
 name = input("What’s your name? ")
 print("Nice to meet you, " + name + "!")
 ```
+👉 **Step 3:** Press the Play Icon to run it, then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!`
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
@@ -90,13 +100,13 @@ print("Nice to meet you, " + name + "!")
 
 ## 🎭 5. No-Code AI Activity (Hands-On!) 🎨
 ### 🔹 Train Your Own AI! 🏆
-1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/)  
+1️⃣ Go to Teachable Machine  
 2️⃣ Choose **Image Project → Standard Image Model**  
 3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
 4️⃣ Click **Train Model → Preview** to test!  
 
 ### 🔹 Play Quick, Draw! (AI That Learns From Your Sketches) ✏️
-1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)  
+1️⃣ Go to Quick, Draw!  
 2️⃣ Draw simple objects (cat, house, tree)  
 3️⃣ Watch AI try to guess your drawings! 🎨  
 
@@ -113,3 +123,4 @@ print("Nice to meet you, " + name + "!")
 
 🔗 **Additional AI Resources** 📚  
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀  
+```
