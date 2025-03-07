@@ -61,7 +61,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ##  🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
-**ChatGPT explanation for the code:** [**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1) 
+-[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1) 
 1️⃣ Click inside a code cell (A gray box labeled 'Code')  
 2️⃣ Copy and paste the following code:
 ```python
@@ -71,7 +71,7 @@ print("Hello AI World!")
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ### 🔹 Do Basic Math ➕➖
-**ChatGPT explanation for the code:** [**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)    
+-[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)    
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
@@ -85,7 +85,7 @@ print("The sum is:", sum)
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ### 🔹 AI-Powered Interaction 🤖 
-**ChatGPT explanation for the code:** [**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)           
+-[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)           
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
