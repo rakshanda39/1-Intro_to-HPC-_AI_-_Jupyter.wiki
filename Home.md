@@ -122,4 +122,9 @@ print("Nice to meet you, " + name + "!")
 ---
 
 # 🔗 **Additional AI Resources** 📚  
+- [Beginner’s Guide to AI](#)  
+- [Learn Python with Fun Projects](#)  
+- [AI Experiments for Kids](#)  
+- [Intro to AI & Machine Learning](#)  
+- [Build Your First AI Model](#)
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
