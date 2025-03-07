@@ -50,7 +50,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding! 🚀**  
 
 ### 🚀 Open Google Colab (Easiest Way!)
-1️⃣ Click Google Colab  
+1️⃣ Click [Google Colab](https://colab.research.google.com/)  
 2️⃣ Click **New Notebook**  
 3️⃣ 🎉 You’re ready to code!  
 
