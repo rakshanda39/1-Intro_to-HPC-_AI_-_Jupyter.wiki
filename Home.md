@@ -122,5 +122,4 @@ print("Nice to meet you, " + name + "!")
 ---
 
 🔗 **Additional AI Resources** 📚  
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀  
-```
+🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
