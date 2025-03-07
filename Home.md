@@ -28,18 +28,18 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 ##  🎬 2. Fun AI Demos 🎮
 ### 🤖 ChatGPT (AI that Writes) 📝💡  
 Try this: _"Write a funny story about a robot in school."_  
-🔗 ChatGPT
+🔗 [ChatGPT](https://chat.openai.com)
 
 ### 🎨 DALL·E (AI that Creates Art) 🖼️  
 Try this: _"A futuristic high school classroom with AI-powered robots."_  
-🔗 DALL·E
+🔗 [DALL·E](https://openai.com/dall-e)
 
 ### 🎓 Teachable Machine (Train an AI!) 🤖  
 No coding needed! Teach AI to recognize hand gestures (✋✊✌️).  
-🔗 Teachable Machine
+🔗 [Teachable Machine](https://teachablemachine.withgoogle.com/)
 
 ### ✏️ Quick, Draw! (AI that Guesses Drawings) 🎮  
-🔗 Quick, Draw!
+🔗 [Quick, Draw!](https://quickdraw.withgoogle.com/)
 
 ---
 
