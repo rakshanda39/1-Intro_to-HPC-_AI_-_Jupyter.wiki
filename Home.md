@@ -121,7 +121,7 @@ print("Nice to meet you, " + name + "!")
   
 ---
 
-### Additional AI Resources 📚
+### 🔗 Additional AI Resources 📚
 
 - <a href="https://www.elementsofai.com/" target="_blank">Beginner’s Guide to AI</a>  
 - <a href="https://www.codecademy.com/learn/learn-python-3" target="_blank">Learn Python with Fun Projects</a>  
