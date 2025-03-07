@@ -1,4 +1,3 @@
-```markdown
 # 🚀✨ Workshop 1: ✨ AI Magic with Jupyter! ✨🚀
 
 ## 🎯 Goal
