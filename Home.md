@@ -97,8 +97,11 @@ print("The sum is:", sum)  # This will print: "The sum is: 15"
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
+# Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
-print("Nice to meet you, " + name + "!")
+
+# Printing a greeting message that includes the user's name
+print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, [name]!"
 ```
 3️⃣ Press the Play Icon(▶) to run it, then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!`
