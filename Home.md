@@ -71,7 +71,7 @@ print("Hello AI World!")
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ### 🔹 Do Basic Math ➕➖
--[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)    
+-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85)    
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
