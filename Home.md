@@ -85,7 +85,7 @@ print("The sum is:", sum)
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ### 🔹 AI-Powered Interaction 🤖 
--[**ChatGPT explanation for the code**](https://chat.openai.com/c/detailed-explanation-for-new-programmers?code=1)           
+-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5)           
 1️⃣ Click inside a new code cell  
 2️⃣ Copy and paste the following code:
 ```python
