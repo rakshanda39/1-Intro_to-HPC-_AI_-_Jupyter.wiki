@@ -1,9 +1,9 @@
 # 🚀✨ Workshop 1: ✨ AI Magic with Jupyter! ✨🚀
 
-## 🎯 Goal
+## # 🎯 Goal
 🎉 Welcome, future AI explorer! In this fun and interactive workshop, you'll discover how AI works, see cool demos, and even write your first AI-powered Python code—all without any prior experience. 🤖🔥
 
-## 📌 What You Will Learn 🧠💡
+## # 📌 What You Will Learn 🧠💡
 ✅ What AI is and how you already use it every day 🎬📱🤖  
 ✅ Hands-on AI demos (like ChatGPT and DALL·E) 🎨📝  
 ✅ How to use Jupyter Notebooks in the easiest way possible 🖥️📊  
@@ -12,7 +12,7 @@
 
 ---
 
-## 📖 1. What is AI? 🤔
+## # 📖 1. What is AI? 🤔
 **AI = Machines that Think! 💡**  
 AI is when computers learn and make decisions like humans. You already use AI every day!  
 
@@ -25,7 +25,7 @@ AI is when computers learn and make decisions like humans. You already use AI ev
 
 ---
 
-## 🎬 2. Fun AI Demos 🎮
+## # 🎬 2. Fun AI Demos 🎮
 ### 🤖 ChatGPT (AI that Writes) 📝💡  
 Try this: _"Write a funny story about a robot in school."_  
 🔗 ChatGPT
@@ -43,7 +43,7 @@ No coding needed! Teach AI to recognize hand gestures (✋✊✌️).
 
 ---
 
-## 💻 3. Getting Started with Jupyter Notebooks 🖥️
+## # 💻 3. Getting Started with Jupyter Notebooks 🖥️
 ### **What is a Jupyter Notebook? 📒**  
 A Jupyter Notebook is like a smart digital notebook where you can write and run Python code in small sections (cells). Think of it as typing notes and instantly running experiments on a computer! 📝💡  
 
@@ -58,7 +58,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 ---
 
-## 🐍 4. Your First Python Code (Step-by-Step) 🚀
+## # 🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
 1️⃣ Click inside a code cell (A gray box labeled 'Code')  
@@ -97,7 +97,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎭 5. No-Code AI Activity (Hands-On!) 🎨
+## # 🎭 5. No-Code AI Activity (Hands-On!) 🎨
 ### 🔹 Train Your Own AI! 🏆
 1️⃣ Go to Teachable Machine  
 2️⃣ Choose **Image Project → Standard Image Model**  
@@ -111,7 +111,7 @@ print("Nice to meet you, " + name + "!")
 
 ---
 
-## 🎯 6. Wrap-Up & Next Steps# 
+## # 🎯 6. Wrap-Up & Next Steps# 
 🎉 Great job! You explored AI, learned Python, and even trained an AI model! Here’s what we covered:
 ✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
