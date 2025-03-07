@@ -119,6 +119,7 @@ print("Nice to meet you, " + name + "!")
 ✅ We trained an AI—without writing any code! 🎓🤖  
 
 🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨  
+---
 
 🔗 **Additional AI Resources** 📚  
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀  
