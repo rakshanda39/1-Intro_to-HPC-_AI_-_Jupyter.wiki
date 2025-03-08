@@ -149,13 +149,9 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 ### 🔗 Additional AI Resources 📚
 
 - [AI Learning Hub](https://learn.microsoft.com/en-us/ai/) 
-
 - [Microsoft Azure AI Fundamentals: AI Overview](https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/)
-
 - [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)  
-  
-
-- [Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/)  
+ - [Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/)  
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
