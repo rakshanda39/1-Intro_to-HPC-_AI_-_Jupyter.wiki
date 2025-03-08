@@ -142,11 +142,14 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 
 ### 🔗 Additional AI Resources 📚
 
-- [Beginner’s Guide to AI](https://www.elementsofai.com/)  
-- [Learn Python with Fun Projects](https://www.codecademy.com/learn/learn-python-3)  
-- [AI Experiments for Kids](https://experiments.withgoogle.com/collection/ai)  
-- [Intro to AI & Machine Learning](https://www.coursera.org/learn/machine-learning)  
-- [Build Your First AI Model](https://www.fast.ai/)  
+- [AI Learning Hub](https://learn.microsoft.com/en-us/ai/) 
 
+- [Microsoft Azure AI Fundamentals: AI Overview](https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/)
+
+- [Microsoft Certified: Azure AI Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/)  
+  
+
+- [Microsoft Certified: Azure AI Engineer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/)  
+  
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
