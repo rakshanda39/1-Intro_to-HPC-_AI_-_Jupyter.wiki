@@ -53,7 +53,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 🔹 **Jupyter = Digital Lab Notebook for AI & Coding! 🚀**  
 
-### 🚀 Open Google Colab (Easiest Way!)
+### 🚀 Step 1: Open Google Colab (Easiest Way!)
 1️⃣ Click [Google Colab](https://colab.research.google.com/)  
 2️⃣ Click + **New Notebook**  
 3️⃣ 🎉 You’re ready to code!  
@@ -65,18 +65,21 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ##  🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢
--[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae)                                
+-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae) 
+### Step 2: Add a New Code Cell                               
 1️⃣ Click + Code in the top left to add a new code cell        
 2️⃣ Copy and paste the following code:
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  # This will display "Hello AI World!" in the output
 ```
-3️⃣ Press the Play Icon(▶) to run it! 🎉  
+### Step 3: Run the Code
+▶ Press the Play Icon(▶) to run it! 🎉  
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ### 🔹 Do Basic Math ➕➖
--[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85)    
+-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca85e9-14e4-8007-915e-52296edf7a85) 
+### Step 4: Add a New Code Cell   
 1️⃣ Click + Code to add another code cell  
 2️⃣ Copy and paste the following code:
 ```python
@@ -92,12 +95,14 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  # This will print: "The sum is: 15"
 ```
-3️⃣ Press the Play Icon(▶) to run it!  
+### Step 5: Run the Code
+▶ Press the Play Icon(▶) to run it!  
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ### 🔹 AI-Powered Interaction 🤖 
--[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5)           
+-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca863c-1224-8007-af21-fac1f0d866a5) 
+### Step 6: Add a New Code Cell          
 1️⃣ Click + Code to add another code cell  
 2️⃣ Copy and paste the following code:
 ```python
@@ -107,7 +112,8 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, [name]!"
 ```
-3️⃣ Press the Play Icon(▶) to run it, then type your name in the box that appears and hit Enter  
+### Step 7: Run the Code
+▶ Press the Play Icon(▶) to run it, then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!`
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
