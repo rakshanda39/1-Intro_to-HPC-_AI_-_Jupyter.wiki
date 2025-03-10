@@ -3,7 +3,7 @@
 ---
 
 ## 🎯 **Goal**
-🎉Learn how AI works through fun demos and hands-on coding! In this interactive workshop, you'll **explore AI concepts, experiment with real-world examples, and write your first AI-powered Python code**—no experience needed! 🚀
+🎉Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code**—all without any prior experience. 🚀
 
 ---
 
