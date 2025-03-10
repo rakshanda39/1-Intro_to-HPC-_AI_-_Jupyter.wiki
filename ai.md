@@ -152,7 +152,7 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 - [Google Colab Guide](https://research.google.com/colaboratory/faq.html)
 - [Google Colab: Getting Started](https://colab.research.google.com/notebooks/intro.ipynb)
 - [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
-- [IBM AI Learning](https://www.ibm.com/training/artificial-intelligence)
+- [Google AI Hub](https://ai.google/)
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
