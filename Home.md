@@ -146,8 +146,10 @@ print("Nice to meet you, " + name + "!")
 ✅ AI is all around us—from voice assistants to movie recommendations! 🎥🎶  
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
 ✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
-✅ We trained an AI—without writing any code! 🎓🤖  
+✅ We trained an AI—without writing any code! 🎓🤖   
+  
 🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
+
 ### 🔗 **Additional AI Resources** 📚      
 - [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
 - [Google's Python Class](https://developers.google.com/edu/python/)      
