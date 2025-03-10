@@ -150,8 +150,8 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
 ### 🔗 **Additional AI Resources** 📚
 - [Google Colab Guide](https://research.google.com/colaboratory/faq.html)
-- [Google Colab: Getting Started](https://learn.microsoft.com/en-us/training/modules/begin-python-coding-minecraft-makecode-azure-notebooks/understand-python-coding-concepts-python-101)
-- [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
+- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)
+- [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/modules/begin-python-coding-minecraft-makecode-azure-notebooks/understand-python-coding-concepts-python-101)
 - [Google AI Hub](https://ai.google/)
   
 
