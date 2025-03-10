@@ -149,9 +149,10 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 ✅ We trained an AI—without writing any code! 🎓🤖  
 🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨
 ### 🔗 **Additional AI Resources** 📚
-- [Google Colab Guide](https://colab.research.google.com/)
-- [Python for Beginners](https://www.python.org/about/gettingstarted/)
-- [AI for Kids](https://www.elementsofai.com/)
+- [Google Colab Guide](https://research.google.com/colaboratory/faq.html)
+- [Google Colab: Getting Started](https://colab.research.google.com/notebooks/intro.ipynb)
+- [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
+- [IBM AI Learning](https://www.ibm.com/training/artificial-intelligence)
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
