@@ -129,13 +129,13 @@ print("Nice to meet you, " + name + "!")
 
 ##  🎭 **5. No-Code AI Activity (Hands-On!)**
 ### 🔹 Train Your Own AI! 🏆
-1️⃣ Go to Teachable Machine  
+1️⃣ Go to [Teachable Machine](https://teachablemachine.withgoogle.com/)     
 2️⃣ Choose **Image Project → Standard Image Model**  
 3️⃣ Train AI to recognize three hand gestures (✋✊✌️)  
 4️⃣ Click **Train Model → Preview** to test!  
 
 ### 🔹 Play Quick, Draw! (AI That Learns From Your Sketches) ✏️
-1️⃣ Go to Quick, Draw!  
+1️⃣ Go to [Quick, Draw!](https://quickdraw.withgoogle.com/)     
 2️⃣ Draw simple objects (cat, house, tree)  
 3️⃣ Watch AI try to guess your drawings! 🎨  
 
