@@ -149,9 +149,9 @@ print("Nice to meet you, " + name + "!")
 ✅ We trained an AI—without writing any code! 🎓🤖  
 🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
 ### 🔗 **Additional AI Resources** 📚      
-- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)
-- [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/modules/begin-python-coding-minecraft-makecode-azure-notebooks/understand-python-coding-concepts-python-101)
-- [Google's Python Class](https://developers.google.com/edu/python/)
+- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
+- [Google's Python Class](https://developers.google.com/edu/python/)      
+- [Fundamental AI Concepts](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/)      
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
