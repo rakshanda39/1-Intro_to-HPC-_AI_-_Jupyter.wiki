@@ -73,7 +73,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 print("Hello AI World!")  # This will display "Hello AI World!" in the output
 ```
 ### **Step 3: Run the Code**
-▶ Click **Run** (▶) and check the output!
+▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ---
