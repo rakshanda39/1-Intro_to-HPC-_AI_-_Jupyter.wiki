@@ -147,7 +147,7 @@ print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, 
 ✅ Jupyter Notebooks let us write and run Python code in the cloud ☁️💻  
 ✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
 ✅ We trained an AI—without writing any code! 🎓🤖  
-🚀 **Next Workshop:** We’ll explore real AI datasets and make colorful charts using Python! 📊✨
+🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
 ### 🔗 **Additional AI Resources** 📚
 - [Google Colab Guide](https://research.google.com/colaboratory/faq.html)
 - [Google Colab: Getting Started](https://colab.research.google.com/notebooks/intro.ipynb)
