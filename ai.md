@@ -65,7 +65,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 
 ### 🔹 Print a Message 📢
 -[**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae) 
-### **Step 2: Add a New Code Cell **                              
+### **Step 2: Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.
 ```python
