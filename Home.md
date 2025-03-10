@@ -70,7 +70,7 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67ca8582-ff54-8007-8b54-fdb20e7a2eae)
 ```python
 # The print function outputs the message to the screen
-print("Hello AI World!")  # This will display "Hello AI World!" in the output
+print("Hello AI World!")  
 ```
 ### **Step 3: Run the Code**
 ▶ Click **Run** (▶) and check the output!   
@@ -94,7 +94,7 @@ b = 5
 sum = a + b
 
 # Printing the result of the sum to the screen
-print("The sum is:", sum)  # This will print: "The sum is: 15"
+print("The sum is:", sum)  
 ```
 ### **Step 5: Run the Code**
 ▶ Click **Run** (▶) and check the output. 
@@ -113,7 +113,7 @@ print("The sum is:", sum)  # This will print: "The sum is: 15"
 name = input("What’s your name? ")
 
 # Printing a greeting message that includes the user's name
-print("Nice to meet you, " + name + "!")  # This will print: "Nice to meet you, [name]!"
+print("Nice to meet you, " + name + "!")  
 ```
 ### **Step 7: Run the Code**
 ▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
