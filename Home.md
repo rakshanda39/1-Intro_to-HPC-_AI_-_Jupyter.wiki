@@ -151,7 +151,7 @@ print("Nice to meet you, " + name + "!")
 ### 🔗 **Additional AI Resources** 📚      
 - [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)
 - [Microsoft Learn - Python for Beginners](https://learn.microsoft.com/en-us/training/modules/begin-python-coding-minecraft-makecode-azure-notebooks/understand-python-coding-concepts-python-101)
-- [Google AI Hub](https://ai.google/)
+- [Google's Python Class](https://developers.google.com/edu/python/)
   
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
