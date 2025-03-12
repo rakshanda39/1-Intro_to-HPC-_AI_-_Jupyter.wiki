@@ -93,8 +93,7 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-3️⃣ ▶ Click **Run** (▶) and check the output. 
-🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
+3️⃣ ▶ Click **Run** (▶) and check the output.     
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ---
