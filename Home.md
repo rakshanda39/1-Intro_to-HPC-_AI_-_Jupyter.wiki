@@ -1,7 +1,5 @@
 # 🚀✨ **Workshop 1: ✨AI Magic with Jupyter!** ✨🚀
 
----
-
 ## 🎯 **Goal**
 🎉Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code**—all without any prior experience. 🚀
 
@@ -72,14 +70,13 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-### **Step 3: Run the Code**
-▶ Click **Run** (▶) and check the output!   
+3️⃣ ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
 
 ---
 
 ### 🔹 Do Basic Math ➕➖
-### **Step 4: Add a New Code Cell**  
+### **Step 3: Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.       
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0e086-ded8-800b-b212-823aaa87f594) 
@@ -96,15 +93,14 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-### **Step 5: Run the Code**
-▶ Click **Run** (▶) and check the output. 
+3️⃣ ▶ Click **Run** (▶) and check the output. 
 🧐 **What’s happening?** The computer adds `10 + 5` and prints the result! 🔢      
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
 
 ---
 
 ### 🔹 AI-Powered Interaction 🤖  
-### **Step 6: Add a New Code Cell**          
+### **Step 4: Add a New Code Cell**          
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.               
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d0e0db-22c8-800b-9caa-470c6045d528)
@@ -115,11 +111,8 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-### **Step 7: Run the Code**
-▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
-✅ AI will greet you with: `Nice to meet you, [Your Name]!
-
----
+3️⃣▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
+✅ AI will greet you with: `Nice to meet you, [Your Name]!   
 
 🎯 **Challenge:** Modify the message or numbers and rerun!
 
