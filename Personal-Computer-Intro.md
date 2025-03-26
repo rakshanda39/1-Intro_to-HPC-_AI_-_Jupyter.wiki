@@ -62,9 +62,10 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 ##  🐍 4. Your First Python Code (Step-by-Step) 🚀
 
 ### 🔹 Print a Message 📢 
-### **Step 2: Add a New Code Cell**                              
+### **➕🐍 Add a New Code Cell**                              
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
-2️⃣ Copy and paste the following into the new code cell.          
+2️⃣ Copy and paste the following into the new code cell.    
+      
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)
 ```python
 # The print function outputs the message to the screen
@@ -76,9 +77,10 @@ print("Hello AI World!")
 ---
 
 ### 🔹 Do Basic Math ➕➖
-### **Step 3: Add a New Code Cell**  
+### **➕🐍 Add a New Code Cell**  
 1️⃣ Click **+ Code** to add another code cell.  
-2️⃣ Copy and paste the following code into the new code cell.       
+2️⃣ Copy and paste the following code into the new code cell.  
+     
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
 ```python
 # Assigning the value 10 to variable 'a'
@@ -99,9 +101,10 @@ print("The sum is:", sum)
 ---
 
 ### 🔹 AI-Powered Interaction 🤖  
-### **Step 4: Add a New Code Cell**          
+### **➕🐍 Add a New Code Cell**       
 1️⃣ Click **+ Code** to add another code cell.  
-2️⃣ Copy and paste the following code into the new code cell.               
+2️⃣ Copy and paste the following code into the new code cell.  
+             
 [**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
