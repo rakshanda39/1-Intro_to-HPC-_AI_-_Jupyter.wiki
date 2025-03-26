@@ -142,12 +142,24 @@ print("Nice to meet you, " + name + "!")
   
 🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
 
-### 🔗 **Additional AI Resources** 📚      
-- [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
-- [Python Introduction](https://www.w3schools.com/python/python_intro.asp)
-⚠ **Warning**: Please use only the two green buttons (“Previous” and “Next”) to navigate the tutorial. Avoid clicking on other links to prevent being redirected to ads.      
-- [Artificial Intelligence for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=artificial-intelligence-for-beginners-a-curriculum)
-- [Using Jupyter Notebooks](https://www.rpgroup.caltech.edu/aph161/assets/tut/t0b/t0b_jupyter_notebooks.html?utm_source=chatgpt.com)      
-  
+---
+
+### 🔗 **Additional AI Resources** 📚   
+- [Google Colab Guide](https://colab.research.google.com/)     
+- [Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)<br>
+- [W3Schools Data Science Introduction](https://www.w3schools.com/datascience/ds_introduction.asp)
+- [Microsoft: Fundamentals of Generative AI](https://learn.microsoft.com/en-us/training/modules/fundamentals-generative-ai/)      
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀 
+
+---
+
+### 📝 Workshop Feedback Survey 
+
+Thanks for completing this workshop!🎆
+
+We'd love to hear what you think so we can make future workshops even better. 💡
+
+📌 **[Survey link]**
+
+---
