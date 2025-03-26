@@ -144,7 +144,7 @@ print("Nice to meet you, " + name + "!")
 
 ### 🔗 **Additional AI Resources** 📚      
 - [Google Colab: Getting Started](https://colab.research.google.com/#scrollTo=GJBs_flRovLc)     
-- [Google's Python Class](https://developers.google.com/edu/python/)      
+- [The Python Tutorial](https://docs.python.org/3/tutorial/)      
 - [Artificial Intelligence for Beginners](https://microsoft.github.io/AI-For-Beginners/?id=artificial-intelligence-for-beginners-a-curriculum)
 - [Using Jupyter Notebooks](https://www.rpgroup.caltech.edu/aph161/assets/tut/t0b/t0b_jupyter_notebooks.html?utm_source=chatgpt.com)      
   
