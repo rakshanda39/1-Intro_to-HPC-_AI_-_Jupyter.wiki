@@ -66,12 +66,12 @@ A Jupyter Notebook is like a smart digital notebook where you can write and run 
 1️⃣ Click **+ Code** in the top left to add a new code cell.        
 2️⃣ Copy and paste the following into the new code cell.    
       
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)       
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b2ac-9fc4-800e-bd82-c8dd2d9e8619)       
 ```python
 # The print function outputs the message to the screen
 print("Hello AI World!")  
 ```
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)  
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d10831-ef2c-800e-af89-1b0241fc58ce)  
 
 3️⃣ ▶ Click **Run** (▶) and check the output!   
 ✅ If done correctly, you should see: `Hello AI World!` printed below the cell.
@@ -83,7 +83,7 @@ print("Hello AI World!")
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
      
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)      
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b3c9-02d0-800e-9040-48507ab4de7f)      
 ```python
 # Assigning the value 10 to variable 'a'
 a = 10
@@ -97,7 +97,7 @@ sum = a + b
 # Printing the result of the sum to the screen
 print("The sum is:", sum)  
 ```
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d1089c-6ebc-800e-ad20-492feda68d7f) 
 
 3️⃣ ▶ Click **Run** (▶) and check the output.     
 ✅ AI will calculate the sum for you: The sum is 15! 🎉
@@ -109,7 +109,7 @@ print("The sum is:", sum)
 1️⃣ Click **+ Code** to add another code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
              
-[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)   
+🔗[**ChatGPT prompt for generating the code**](https://chatgpt.com/share/67e4b4d3-7390-800e-89f7-a15c444f0556)   
 ```python
 # Asking the user for their name and storing the input in the variable 'name'
 name = input("What’s your name? ")
@@ -117,7 +117,7 @@ name = input("What’s your name? ")
 # Printing a greeting message that includes the user's name
 print("Nice to meet you, " + name + "!")  
 ```
-[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
+🔗[**ChatGPT explanation for the code**](https://chatgpt.com/share/67d108fb-2c58-800e-8dd3-845a2888eedf)
 
 3️⃣▶ Click **Run** (▶) , then type your name in the box that appears and hit Enter  
 ✅ AI will greet you with: `Nice to meet you, [Your Name]!   
