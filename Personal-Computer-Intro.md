@@ -1,4 +1,4 @@
-# 🚀✨ **Workshop 1: ✨AI Magic with Jupyter!** ✨🚀
+# 🚀✨ ** PC: ✨AI Magic with Jupyter!** ✨🚀
 
 ## 🎯 **Goal**
 🎉Welcome, future AI explorer! In this fun and interactive workshop, you'll discover **how AI works, see cool demos, and even write your first AI-powered Python code**—all without any prior experience. 🚀
@@ -149,7 +149,7 @@ print("Nice to meet you, " + name + "!")
 ✅ We wrote Python code: printing, doing math, and taking user input 🐍✍️  
 ✅ We trained an AI—without writing any code! 🎓🤖   
   
-🚀 **Next Workshop:** [📊 Visualize AI Data!](#)
+🚀 **Next Workshop:** [📊 Visualize AI Data!](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-data-exploration)
 
 ---
 
